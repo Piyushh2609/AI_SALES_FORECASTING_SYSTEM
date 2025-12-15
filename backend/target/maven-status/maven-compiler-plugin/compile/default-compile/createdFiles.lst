@@ -1,0 +1,7 @@
+com\example\aisales\AiSalesBackendApplication.class
+com\example\aisales\repository\PredictionRepository.class
+com\example\aisales\repository\SalesRecordRepository.class
+com\example\aisales\service\ModelService.class
+com\example\aisales\model\Prediction.class
+com\example\aisales\model\SalesRecord.class
+com\example\aisales\controller\ApiController.class
